@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Comidas Típicas",
+    "slug": "comidas-tipicas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.dev.comidasTipicas" },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#C0392B" },
+      "package": "com.dev.comidasTipicas"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-image-picker", {
+        "photosPermission": "O app precisa acessar sua galeria para adicionar fotos das comidas."
+      }]
+    ],
+    "scheme": "comidasTipicas"
+  }
+}
